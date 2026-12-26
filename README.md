@@ -1,26 +1,76 @@
-<p align="center"><img src="icon.png" width="128" alt="Little Painter"></p>
+# الرسّام الصغير · Little Painter
 
-<h1 align="center">الرسّام الصغير · Little Painter · Le petit peintre</h1>
+**A colouring and learning app for children — pick a picture, colour it, and hear its name in English, Arabic or French.**
 
-تطبيق تلوين وتعلّم للأطفال على ويندوز، بالعربية والإنجليزية والفرنسية.
-A colouring and learning app for children on Windows, in Arabic, English and French.
+[![Latest release](https://img.shields.io/github/v/release/mohama-mohamad/LittlePainter-releases?label=latest%20release&color=6A4BD6)](https://github.com/mohama-mohamad/LittlePainter-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows-2A2350)](#requirements)
+[![Developer](https://img.shields.io/badge/developer-Mohamad%20Mohamad-00C8E6)](https://www.mmouhamad.com/)
 
-## التحميل · Download
+This repository hosts only the **ready-to-run application** for download. It is not the source
+code repository — the project itself is developed privately and does not live here.
 
-**[⬇ ColorNest.zip](../../releases/latest/download/ColorNest.zip)** — Windows 10 / 11 (64-bit)
+---
 
-1. فكّ الضغط في مجلد تملك صلاحية الكتابة فيه، ثم شغّل `colornest.exe`.
-2. Extract into a folder you can write to, then run `colornest.exe`.
+## Screenshots
 
-قد يعرض ويندوز تحذير SmartScreen لأن التطبيق غير موقّع بشهادة تجارية: «مزيد من المعلومات» ثم «التشغيل على أي حال».
-Windows may show a SmartScreen warning because the app has no commercial certificate: "More info", then "Run anyway".
+| Sections | Pictures |
+|:---:|:---:|
+| ![Sections](images/home.jpg) | ![Pictures of a section](images/section.jpg) |
 
-## المزايا · Features
+| Colouring | Watch and listen |
+|:---:|:---:|
+| ![Colouring a picture](images/colouring.jpg) | ![Watch and listen](images/watch-and-listen.jpg) |
 
-| | |
-|---|---|
-| 🎨 صور للتلوين مصنّفة: الحروف، الأرقام، الحيوانات، العائلة، المدرسة وغيرها | Colouring pages by category |
-| 🖌️ أدوات تلوين ورسم وأشكال ونصوص وملصقات | Brushes, shapes, text and stickers |
-| 🎬 شاهِدْ واسْمَعْ: فيديوهات قصيرة مع النطق | Watch and listen: short clips with spoken words |
-| ⭐ المفضّلة وألبوم الأعمال المنجزة | Favourites and an album |
-| 🔄 تحديث تلقائي موقّع | Signed automatic updates |
+| Space | About |
+|:---:|:---:|
+| ![Space words](images/space.jpg) | ![About](images/about.jpg) |
+
+## Features
+
+- **Ready pictures by section** — Arabic, English and French letters and numbers, animals, fruit,
+  family, school, the body, vehicles and more.
+- **Colouring tools** — fill, brushes that can stay inside the lines, eraser, undo and redo.
+- **Shapes, text and stickers** — lines, squares, circles, writing with a choice of fonts, and
+  stickers that can be resized and coloured.
+- **Spoken words** — every picture says its name.
+- **Watch and listen** — short clips of animals, vehicles, jobs, family, feelings, opposites and
+  sentences, plus space words.
+- **Favourites and album** — keep the pictures the child likes and the ones they finished.
+- **Three languages** — the whole interface switches between English, Arabic (right to left) and French.
+- **Signed automatic updates** — only a release signed with the developer's private key is accepted.
+- **Child-friendly** — no ads and no accounts; the child's pictures stay on the computer.
+
+## Download
+
+**[⬇ Download ColorNest.zip](https://github.com/mohama-mohamad/LittlePainter-releases/releases/latest/download/ColorNest.zip)**
+(about 91 MB), or see the [Releases page](https://github.com/mohama-mohamad/LittlePainter-releases/releases/latest).
+
+No installer is required: extract the zip into a folder you can write to, then run `colornest.exe`.
+The app keeps itself updated afterwards.
+
+## Requirements
+
+Windows 10 or later, 64-bit.
+
+## Good to know
+
+- The application is not code-signed with a commercial certificate, so Windows SmartScreen may warn
+  on first run: "More info", then "Run anyway".
+- Updates are checked against a private signing key before they are applied.
+
+---
+
+<div dir="rtl">
+
+## بالعربية
+
+تطبيق تلوين وتعلّم للأطفال على ويندوز: صور جاهزة مصنّفة، وأدوات تلوين ورسم، ونطق للكلمات،
+وقسم «شاهِدْ واسْمَعْ»، بثلاث لغات، دون إعلانات أو حسابات.
+
+**التحميل:** نزّل `ColorNest.zip` من الرابط أعلاه، وفكّ الضغط، ثم شغّل `colornest.exe`.
+
+</div>
+
+## Developer
+
+[Mohamad Mohamad](https://www.mmouhamad.com/)
