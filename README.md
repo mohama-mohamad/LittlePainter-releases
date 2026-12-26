@@ -13,17 +13,53 @@ code repository — the project itself is developed privately and does not live 
 
 ## Screenshots
 
+### English
+
 | Sections | Pictures |
 |:---:|:---:|
-| ![Sections](images/home.jpg) | ![Pictures of a section](images/section.jpg) |
+| ![Sections](images/en/home.jpg) | ![Pictures](images/en/section.jpg) |
 
 | Colouring | Watch and listen |
 |:---:|:---:|
-| ![Colouring a picture](images/colouring.jpg) | ![Watch and listen](images/watch-and-listen.jpg) |
+| ![Colouring](images/en/colouring.jpg) | ![Watch and listen](images/en/watch-and-listen.jpg) |
 
 | Space | About |
 |:---:|:---:|
-| ![Space words](images/space.jpg) | ![About](images/about.jpg) |
+| ![Space](images/en/space.jpg) | ![About](images/en/about.jpg) |
+
+<details>
+<summary><b>Français</b></summary>
+
+| Rubriques | Dessins |
+|:---:|:---:|
+| ![Rubriques](images/fr/home.jpg) | ![Dessins](images/fr/section.jpg) |
+
+| Coloriage | Regarde et écoute |
+|:---:|:---:|
+| ![Coloriage](images/fr/colouring.jpg) | ![Regarde et écoute](images/fr/watch-and-listen.jpg) |
+
+| L’espace | À propos |
+|:---:|:---:|
+| ![L’espace](images/fr/space.jpg) | ![À propos](images/fr/about.jpg) |
+
+</details>
+
+<details>
+<summary><b>العربية</b></summary>
+
+| الأقسام | الصور |
+|:---:|:---:|
+| ![الأقسام](images/ar/home.jpg) | ![الصور](images/ar/section.jpg) |
+
+| التلوين | شاهِدْ واسْمَعْ |
+|:---:|:---:|
+| ![التلوين](images/ar/colouring.jpg) | ![شاهِدْ واسْمَعْ](images/ar/watch-and-listen.jpg) |
+
+| الفضاء | حول |
+|:---:|:---:|
+| ![الفضاء](images/ar/space.jpg) | ![حول](images/ar/about.jpg) |
+
+</details>
 
 ## Features
 
