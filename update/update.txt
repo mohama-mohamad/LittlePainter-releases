@@ -1,0 +1,2 @@
+version 1.0.2
+file LittlePainter-Setup.exe cb1ca3b13e1b56a12e089a518ea187f0a38dc46bceed264c8fdf0b0e0c0af401

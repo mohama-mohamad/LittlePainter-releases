@@ -82,7 +82,10 @@ code repository — the project itself is developed privately and does not live 
 (about 87 MB), or see the [Releases page](https://github.com/mohama-mohamad/LittlePainter-releases/releases/latest).
 
 Run the setup file. It installs for the current user, with no administrator rights, and the app keeps
-itself updated afterwards. `ColorNest.zip` is the portable copy, also used by the automatic update.
+itself updated afterwards.
+
+**Version 1.0.0 or 1.0.1 installed?** Download and run the setup file once; those versions cannot update
+themselves to 1.0.2 and later.
 
 ## Requirements
 
