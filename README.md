@@ -42,11 +42,11 @@ code repository — the project itself is developed privately and does not live 
 
 ## Download
 
-**[⬇ Download ColorNest.zip](https://github.com/mohama-mohamad/LittlePainter-releases/releases/latest/download/ColorNest.zip)**
-(about 91 MB), or see the [Releases page](https://github.com/mohama-mohamad/LittlePainter-releases/releases/latest).
+**[⬇ Download LittlePainter-Setup.exe](https://github.com/mohama-mohamad/LittlePainter-releases/releases/latest/download/LittlePainter-Setup.exe)**
+(about 87 MB), or see the [Releases page](https://github.com/mohama-mohamad/LittlePainter-releases/releases/latest).
 
-No installer is required: extract the zip into a folder you can write to, then run `colornest.exe`.
-The app keeps itself updated afterwards.
+Run the setup file. It installs for the current user, with no administrator rights, and the app keeps
+itself updated afterwards. `ColorNest.zip` is the portable copy, also used by the automatic update.
 
 ## Requirements
 
@@ -67,7 +67,7 @@ Windows 10 or later, 64-bit.
 تطبيق تلوين وتعلّم للأطفال على ويندوز: صور جاهزة مصنّفة، وأدوات تلوين ورسم، ونطق للكلمات،
 وقسم «شاهِدْ واسْمَعْ»، بثلاث لغات، دون إعلانات أو حسابات.
 
-**التحميل:** نزّل `ColorNest.zip` من الرابط أعلاه، وفكّ الضغط، ثم شغّل `colornest.exe`.
+**التحميل:** نزّل `LittlePainter-Setup.exe` من الرابط أعلاه ثم شغّله.
 
 </div>
 
